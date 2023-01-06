@@ -6,6 +6,13 @@ esp8266 e esp32dev
 
 * [mechatronicsblog](https://mechatronicsblog.com/an-introductory-guide-to-esp8266-esp-xx-modules-and-nodemcu/)
 
+### Fonte de energia protoboard
+
+YwRobot MB Power v2
+
+* [bosontreinamentos](http://www.bosontreinamentos.com.br/eletronica/modulo-de-fonte-para-matriz-de-contatos-ywrobot-analise/)
+* [wiki sunfounder](http://wiki.sunfounder.cc/index.php?title=How_to_use_YwRobot_Power_Supply_Properly)
+
 ### Sensor de umidade do solo
 
 Monitor de umidade do solo
