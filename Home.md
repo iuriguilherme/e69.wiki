@@ -29,3 +29,13 @@ Monitor de umidade do solo
 ![Esquemático](https://how2electronics.com/wp-content/uploads/2019/11/Capacitive-Soil-Moisture-Sensor-Schematic-1.png)
 
 ![Pinout](https://diyi0t.com/wp-content/uploads/2020/08/Soil-Moisture-Sensor-ESP8266-NodeMCU_Steckplatine.png)
+
+---
+
+## Processo de Desenvolvimento
+
+### 2023-01-23
+
+Diagnosticando o sensor de umidade - não funciona bem com o YwRobot MB Power v2 em 3.3v, só em 5v:  
+
+[![Diagnosticando o sensor de umidade - não funciona bem com o YwRobot MB Power v2 em 3.3v, só em 5v](http://img.youtube.com/vi/tOgjGh39RGU/0.jpg)](http://www.youtube.com/watch?v=tOgjGh39RGU "Diagnosticando o sensor de umidade - não funciona bem com o YwRobot MB Power v2 em 3.3v, só em 5v")
